@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "mintmod",
+  "version": "${version}",
+  "name": "MintMod",
+  "description": "A mint block, mint sprig and craftable mojito drink.",
+  "authors": ["smerk3r"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": { "main": ["ru.smerk3r.mintmod.MintMod"] },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
